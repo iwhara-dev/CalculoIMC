@@ -1,0 +1,10 @@
+# Arquivos compilados Java
+*.class
+
+# Pastas de IDE
+.vscode/
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
